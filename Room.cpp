@@ -28,7 +28,7 @@ Item* Room::removeItem(const char* itemName) {
     }
   }
 
-  return nullptr
+  return nullptr;
 }
 
 vector<Item*> Room::getItems() {
@@ -54,7 +54,7 @@ void Room::printExits() {
 
 void Room::printLongDescription() {
   cout << "You are " << description << endl;
-  printExit();
+  printExits();
 
   if(items.size() > 0) {
     cout << "You see the following items: " ;

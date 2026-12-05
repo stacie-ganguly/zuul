@@ -10,7 +10,7 @@ Game::Game() {
 	createRooms();
 }
 
-Game::Game() {
+Game::~Game() {
 	for(int i = 0; i < allItems.size(); i++) {
 		delete allItems[i];
 	}
@@ -45,6 +45,8 @@ void Game::createRooms() {
 	Room* narnia = new Room("in Narnia, the world of closets");
 
 	Room* neverNeverLand = new Room("in Never Never Land, the land of Justin Bieber's songs");
+
+	Room* krull = new Room("in Krull, the land of skrulls");
 
 	Room* hyrule = new Room("in Hyrule, the legend of Zelda");
 
@@ -108,8 +110,8 @@ void Game::createRooms() {
     	middleEarth->setExit("north", oz);
     	middleEarth->setExit("south", moonBeamValley);
 
-    	moonbeamValley->setExit("north", middleEarth);
-    	moonbeamValley->setExit("south", dreamlands);
+    	moonBeamValley->setExit("north", middleEarth);
+    	moonBeamValley->setExit("south", dreamlands);
 
     	dreamlands->setExit("north", moonBeamValley);
     	dreamlands->setExit("east", kadah);
@@ -392,8 +394,6 @@ void Game::createRooms() {
 
     		return false;
 	}
-
-}
 
 
 

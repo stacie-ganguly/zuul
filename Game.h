@@ -22,7 +22,7 @@ private:
 
 	void createRooms();
 	void printWelcome();
-	bool processComand(const char* commandWord, const char* secondWord);
+	bool processCommand(const char* commandWord, const char* secondWord);
 	bool checkWin();
 	void printHelp();
 	bool goRoom(const char* direction);

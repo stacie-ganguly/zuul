@@ -5,7 +5,7 @@
 
 #include <cstring>
 
-class Item: {
+class Item {
 private:
   char name[50];
 
