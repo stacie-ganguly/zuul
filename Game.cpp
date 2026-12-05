@@ -99,7 +99,7 @@ void Game::createRooms() {
     	narnia->setExit("west", krull);
     	narnia->setExit("south", wonderland);
 
-    	neverNeverland->setExit("west", narnia);
+    	neverNeverLand->setExit("west", narnia);
 
     	krull->setExit("east", narnia);
     	krull->setExit("south", oz);
@@ -358,7 +358,10 @@ void Game::createRooms() {
 
 // checking if player won
 	bool Game::checkWin() {
-    		if (currentRoom != utopia) {
+    		cout << "DEBUGGING: Checking if win works" << endl;
+		cout << "In Utopia: " << (currentRoom == utopia) << endl;
+
+		if (currentRoom != utopia) {
         		return false;
     		}
 
@@ -384,7 +387,10 @@ void Game::createRooms() {
         		}
     		}
 
-    		if (hasAriana && hasDrink && hasFood) {
+    		cout << "Has Ariana: " << hasAriana << endl;
+		cout << "Has drink: " << hasDrink << endl;
+		cout << "Has food: " << hasFood << endl;
+		if (hasAriana && hasDrink && hasFood) {
         		cout << endl;
         		cout << "Congratulations! You rescued Ariana!" << endl;
         		cout << "You have successfully completed your mission!" << endl;
